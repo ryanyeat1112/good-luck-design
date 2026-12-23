@@ -13,6 +13,7 @@ For N attempts with hit rate p per attempt: P(at least one hit) = 1 − (1 − p
 
 - **Correlation.** Attempts by one person share the same profile, skills, audience and taste, so they tend to fail together. Because 1 − (1 − p)^N is concave in p, uncertainty about p always lowers the true odds: treat the formula as an upper bound. Example: if p is 8% or ~0% with equal odds (mean 4%), P(≥1 hit in 60) is about 50%, not 91%.
 - **p is a guess.** Without a real base rate, give a low/mid/high range and say which end flips the decision.
+- **p and C drift.** New tools, rules and markets move them, sometimes abruptly. Date each estimate, re-price C with today's tools before ruling an option in or out, and read an old failure as evidence about that moment, not a permanent verdict.
 - **C is mostly time and attention**, not cash. Count the hours and what they displace (coursework, sleep, relationships).
 - **Cheap to try means crowded.** Where attempts are nearly free, many people try, and p drops.
 - **Compounding is the real engine.** Attempts that reuse code, audience, skills and contacts raise p over time. Design for reuse, not for independent lottery tickets.
@@ -23,11 +24,13 @@ For N attempts with hit rate p per attempt: P(at least one hit) = 1 − (1 − p
 
 Scale depth to the question. A quick question gets a short answer, not every step.
 
-1. **Classify and set the floor.** Sort each part of the problem into power-law, threshold or linear. Identify the floor that must not break: money, health, sleep, academic standing, legal or visa status, key relationships. If the floor is unclear, ask one or two questions instead of assuming. Anything that can breach the floor is cut or shrunk, whatever its upside.
-2. **Price the options.** For each option state C (time, money, attention, what it displaces), R (capped or uncapped, and who has actually received it, how often), and its effect on future N (frees up or locks in). Mark every number as an estimate with a range, and flag upside evidence that comes only from survivors. Separate the cheap step (applying, emailing, prototyping) from the costly commitment it may lead to (enrolling, accepting, quitting) and judge them separately.
+1. **Classify and set the floor.** Sort each part of the problem into power-law, threshold or linear. Identify the floor that must not break: money, health, sleep, academic standing, legal or visa status, key relationships. If the floor is unclear, ask one or two questions instead of assuming. Anything that can breach the floor is cut or shrunk, whatever its upside. A closing window can raise a bet's priority; it never lowers the floor.
+2. **Price the options.** For each option state C (time, money, attention, what it displaces), R (capped or uncapped, and who has actually received it, how often), and its effect on future attempts: N (frees up or locks in) and p (access to people, tools and early information). Mark every number as an estimate with a range, and flag upside evidence that comes only from survivors. Separate the cheap step (applying, emailing, prototyping) from the costly commitment it may lead to (enrolling, accepting, quitting) and judge them separately. Match the size of the commitment to the kind of upside: do not pay a power-law price (years, heavy tuition, quitting) for a capped or linear option (a fair price for a solid floor is fine), and ask for evidence before accepting that an option is power-law at all.
 3. **Shape the barbell.** Floor: protect it, and stop threshold variables at a pass line set per target. Bets: small, visible, reusable. Default split is about 80/20 of discretionary time; adjust to the user's real slack, and drop bets to zero while the floor is shaky. Scope each bet to the smallest artifact that tests its riskiest assumption, on a cycle that fits the domain (software or content: 1–3 weeks; hardware with parts or PCB lead times: 4–8 weeks; research: a milestone about monthly).
 4. **Set stop rules at two levels.**
-   - Per bet: a fixed date and a check on a leading indicator (replies, users, a working demo), not on the final hit.
+   - Per bet: write the kill line before starting: which leading indicator (replies, users, a working demo), what level, by what date. Judge that, not the final hit.
+   - Set the date by how fast the domain gives feedback. Fast (software, content, outreach): flat at the kill line means stop, not extend. Slow (research, hardware, hard skills): judge internal milestones; outside silence is not yet a signal, and quitting early throws away compounding.
+   - Stopping is shelving, not deleting. Log what blocked the bet and what would have to change; reopen it only when that changes.
    - Per strategy: a review every ~5 bets or ~2 months. If leading indicators stay flat, lower the estimate of p and change one thing: audience, format, domain, or depth per bet. Continuing needs evidence; it is not the default.
    - If sleep, health, grades or relationships slip, shrink the bets first.
 
@@ -35,10 +38,10 @@ Scale depth to the question. A quick question gets a short answer, not every ste
 
 - End with something usable: the floor, the bet or bets, the next deliverable with a date, and the review point.
 - Show the key assumptions and one line of sensitivity ("this flips if p < X or if it costs more than Y h/week").
-- Never invent statistics, base rates or anecdotes. Cases like Pieter Levels or Amazon are survivor stories: they illustrate the structure, not the odds.
+- Never invent statistics, base rates or anecdotes. Cases like Pieter Levels or Amazon are survivor stories: they illustrate the structure, not the odds. Forecasts from people with a stake in them (investors, vendors) enter as assumptions, not base rates.
 - Visa, work-permit, fee and admission rules change often. Verify them with a search and give the date; do not rely on numbers written in this skill or in old notes.
 - No generic pep talk, and no pressure to keep shipping when the user is exhausted or distressed: the floor comes first.
-- Use `references/decision-templates.md` for the fit check, gates, option matrix, odds table and review templates.
+- Use `references/decision-templates.md` for the fit check, gates, option matrix, odds table, review and shelf-log templates.
 
 ## About the name
 
