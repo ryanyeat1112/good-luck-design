@@ -25,8 +25,10 @@ Fill every cell with a range and mark it as data (with source and date) or assum
 
 | Option | Cost to try | Cost to commit | Upside: capped or uncapped, and evidence | Effect on future attempts | Threshold variables and pass line | Role |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| A | | | | frees up / locks in | | Floor / Bet / Drop |
+| A | | | | frees up / locks in; raises p (people, tools, early information)? | | Floor / Bet / Drop |
 | B | | | | | | |
+
+Price check: is each option's cost to commit in proportion to its kind of upside? Large commitment with capped upside → drop it or find a cheaper version, unless it is what buys the floor and the price is fair for that.
 
 Policy facts (visas, work permits, fees, program rules): note the date checked.
 
@@ -34,6 +36,7 @@ Policy facts (visas, work permits, fees, program rules): note the date checked.
 
 - **p**: low / mid / high, and what each is based on.
 - **Correlation**: would these attempts fail together (same profile, same pitch, same audience)? If yes, read the table below as a ceiling.
+- **Date**: when was each estimate made, and what would make it stale (new tool, new rule, market shift)?
 - **Full cost per attempt**: hours, money, what it displaces.
 - **Break-even**: the conclusion flips if ___.
 
@@ -48,16 +51,18 @@ P(at least one hit) = 1 − (1 − p)^N, assuming independent attempts (upper bo
 
 ## 5. Ship loop (adjust lengths to the domain)
 
+- **Kill line, written first.** Stop if [indicator] is below [level] by [date]. Fast-feedback domains: weeks. Slow-feedback domains: use internal milestones instead of outside response.
 - **Phase 1 — riskiest proof.** Build only the part most likely to fail. Hardware: order parts in the first days, then bench-test.
 - **Phase 2 — minimal artifact.** README plus a short demo video, a live URL, or a one-page write-up.
 - **Ship date.** Fixed in advance.
-- **After shipping.** Record the leading indicator, then choose: double down / iterate the same bet / archive.
+- **After shipping.** Record the leading indicator, then choose: double down / one more iteration with a new kill line (only if the indicator is rising) / shelve (section 8).
 
 ## 6. Strategy review (every ~5 bets or ~2 months)
 
 - Leading indicators across bets: rising / flat / falling.
 - Actual hours vs. planned; is the floor intact?
 - Flat for two reviews → change one variable: audience, format, domain, or depth per bet (sometimes the fix is fewer, deeper bets).
+- Shelf check: has the blocker on any shelved bet changed? If not, leave it.
 - Burnout check: sleep, health, grades, relationships. If any is slipping, shrink the bets first.
 
 ## 7. Barbell allocation
@@ -65,3 +70,13 @@ P(at least one hit) = 1 − (1 − p)^N, assuming independent attempts (upper bo
 - **Floor** (about 80% of discretionary effort; more when the floor is shaky): core degree or job, health, key relationships, threshold variables up to their pass line, and deep skills that later bets reuse.
 - **Bets** (about 20%; zero while the floor is at risk): small, visible, reusable attempts such as open-source tools, research demos, targeted outreach, micro-products.
 - **Avoid**: costly commitments justified only by prestige, polishing with no outside feedback, and grinding a threshold variable past its pass line.
+
+## 8. Shelf log
+
+One row per stopped bet, so that stopping early is cheap and reversible.
+
+| Bet | Shelved on | Result vs. kill line | What blocked it (skill, tool, cost, timing, no demand) | Reopen when | What carries over |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| | | | | | |
+
+If the blocker is "no demand", the default is to leave it shelved.
