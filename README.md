@@ -10,13 +10,13 @@ An Agent Skill for hit-driven goals: turn one big, slow bet into many cheap, sur
 - **Floor first / 先守底线**：钱、健康、睡眠、学业、签证身份、重要关系，任何可能击穿底线的选项先砍掉或缩小。
 - **Honest odds / 诚实的概率**：`P(至少命中一次) = 1 − (1 − p)^N` 只在尝试相互独立、p 已知时成立。同一个人的尝试往往一起失败，所以公式给出的是上限；每个数字都标成假设，并给出敏感性。
 - **Barbell & scoping / 杠铃与切范围**：约 80% 守底盘、20% 做小而可见、可复用的下注；迭代周期按领域调整（软件 1–3 周，硬件 4–8 周，科研约每月一个里程碑）。
-- **Two-level stop rules / 两层止损**：单次下注看领先指标；整体策略每约 5 次或 2 个月复盘一次，指标长期不动就换方向，而不是默认“继续发”。
+- **Two-level stop rules / 两层止损**：每次下注开始前先写好止损线（看哪个领先指标、到什么水平、截止哪天），停掉的下注进搁置清单，卡点变了才重启；整体策略每约 5 次或 2 个月复盘一次，指标长期不动就换方向，而不是默认“继续发”。
 
 ## When not to use / 不适用
 
 Health, legal, investing or money-management decisions, relationship decisions, crises or burnout, and pure threshold goals (exams, GPA cutoffs, visa paperwork) beyond setting a pass line.
 
-健康、法律、投资理财、感情决策、危机或过劳状态，以及纯门槛型目标（考试、绩点线、签证材料），这些场景只用来定“过线即止”，不套用整套框架。
+健康、法律、投资理财、感情决策，以及危机或过劳状态，都不适用。纯门槛型目标（考试、绩点线、签证材料）只用它来定一条“过线即止”的线，不套用整套框架。
 
 ## Files / 文件
 
@@ -24,7 +24,7 @@ Health, legal, investing or money-management decisions, relationship decisions, 
 good-luck-design/
 ├── SKILL.md                         # trigger description + workflow + output rules
 └── references/
-    └── decision-templates.md        # fit check, 5 gates, option matrix, odds table, review templates
+    └── decision-templates.md        # fit check, 5 gates, option matrix, odds table, review and shelf log
 ```
 
 ## Install / 安装
